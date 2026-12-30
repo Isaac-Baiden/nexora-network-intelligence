@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27c2df"/><stop offset="1" stop-color="#16759b"/></linearGradient></defs>
+<rect x="4" y="8" width="100" height="100" rx="24" fill="#102b3b" stroke="#2ac6e3" stroke-width="3"/>
+<path d="M28 83V33h12l28 31V33h13v50H69L41 52v31z" fill="url(#g)"/>
+<text x="126" y="77" font-family="Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="4" fill="#eaf5fb">NEX</text>
+<text x="268" y="77" font-family="Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="4" fill="#27c2df">ORA</text>
+<text x="130" y="101" font-family="Arial,sans-serif" font-size="11" letter-spacing="2.6" fill="#8aa9bc">NETWORK INTELLIGENCE PLATFORM</text>
+</svg>
